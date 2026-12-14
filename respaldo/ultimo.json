@@ -1,8 +1,8 @@
 {
   "contrato": "0x8c6ACA8E53BaA96627DFF40552B5f328dCA8F230",
   "chainId": 8453,
-  "bloque": 64354118,
-  "siguienteNumero": 1332,
+  "bloque": 70511667,
+  "siguienteNumero": 1335,
   "miembros": [
     {
       "numero": 1313,
@@ -83,6 +83,18 @@
     {
       "numero": 1331,
       "cuenta": "0x88b9fc9C6FcBF7dbA715bA057FbBDD8a6F6035fD"
+    },
+    {
+      "numero": 1332,
+      "cuenta": "0xA7986Ac0C4F7Ce89762F6f22848Fe5290C837e0b"
+    },
+    {
+      "numero": 1333,
+      "cuenta": "0x94c07fed348459D3B1d43430AC79737b9eD8ba75"
+    },
+    {
+      "numero": 1334,
+      "cuenta": "0xEF0A2228f31233d3CB0cfB116d0e430ebC51b25E"
     }
   ]
 }
